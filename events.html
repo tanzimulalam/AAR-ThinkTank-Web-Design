@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Events | Academy of Analytics and Research</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <a href="index.html">
+            <span class="logo-short">AAR</span>
+            <span class="logo-full">Academy of Analytics and Research</span>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research &amp; Analysis</a></li>
+            <li><a href="experts.html">Experts</a></li>
+            <li><a href="events.html" class="active">Events</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="search-toggle" aria-label="Open search">
+            <span class="search-toggle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="5.25"></circle>
+                <line x1="15" y1="15" x2="20" y2="20"></line>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="search-bar" id="searchBar">
+        <div class="container search-inner">
+          <input
+            type="text"
+            placeholder="Search events by topic or speaker"
+            aria-label="Search events"
+          />
+          <button type="button" class="btn btn-secondary">Search</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero" id="upcoming">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> &nbsp; / &nbsp; Events
+        </div>
+        <h1>Events</h1>
+        <p>
+          Public conversations, private briefings, and roundtables bringing
+          together policymakers, scholars, journalists, and emerging leaders.
+        </p>
+      </div>
+    </section>
+
+    <main class="layout-main">
+      <div class="container two-column">
+        <section>
+          <header class="section-header section-header-tight">
+            <h2>Upcoming Events</h2>
+          </header>
+          <div class="list">
+            <article class="card event-card">
+              <h3>Youth Movements and the Future of Democratic Legitimacy</h3>
+              <p class="event-meta">
+                February 24, 2026 &nbsp;•&nbsp; Hybrid (Washington, DC &amp; Online)
+              </p>
+              <p class="list-text">
+                How are youth‑led movements reshaping the meaning of legitimacy in
+                democracies worldwide? A conversation with activists, scholars, and
+                practitioners on the new architecture of civic power.
+              </p>
+              <div class="expert-tags">
+                <span class="pill">Youth Power</span>
+                <span class="pill">Democracy</span>
+              </div>
+            </article>
+
+            <article class="card event-card">
+              <h3>Institutional Sovereignty Under Stress: A Global Roundtable</h3>
+              <p class="event-meta">
+                March 19, 2026 &nbsp;•&nbsp; Online
+              </p>
+              <p class="list-text">
+                Senior jurists and former central bankers discuss how courts,
+                election bodies, and independent agencies can maintain credibility
+                amid partisan pressure.
+              </p>
+              <div class="expert-tags">
+                <span class="pill">Institutions</span>
+                <span class="pill">Rule of Law</span>
+              </div>
+            </article>
+
+            <article class="card event-card">
+              <h3>Data Security in the Indo‑Pacific</h3>
+              <p class="event-meta">
+                April 11, 2026 &nbsp;•&nbsp; Singapore
+              </p>
+              <p class="list-text">
+                A launch event for AAR’s new report on data flows, digital
+                infrastructure, and cyber norms across the Indo‑Pacific region.
+              </p>
+              <div class="expert-tags">
+                <span class="pill">Data Governance</span>
+                <span class="pill">Indo‑Pacific</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside id="past">
+          <header class="section-header section-header-tight">
+            <h2>Recent Events</h2>
+          </header>
+          <div class="list list-compact">
+            <article class="list-item">
+              <h3>Rebuilding Trust in Global Health Institutions</h3>
+              <p class="list-meta">January 30, 2026</p>
+            </article>
+            <article class="list-item">
+              <h3>The Politics of Decarbonization in Emerging Economies</h3>
+              <p class="list-meta">December 12, 2025</p>
+            </article>
+            <article class="list-item">
+              <h3>AI Governance Beyond the West</h3>
+              <p class="list-meta">November 3, 2025</p>
+            </article>
+            <article class="list-item">
+              <h3>Constitutional Design for Polarized Societies</h3>
+              <p class="list-meta">September 18, 2025</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <div class="logo">
+            <a href="index.html">
+              <span class="logo-short">AAR</span>
+            </a>
+          </div>
+          <p>
+            The Academy of Analytics and Research (AAR) is a nonpartisan policy
+            institute dedicated to advancing data‑driven, globally informed
+            analysis for a more secure, just, and resilient world.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html#mission">Our Mission</a></li>
+              <li><a href="about.html#leadership">Leadership</a></li>
+              <li><a href="about.html#careers">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Research</h4>
+            <ul>
+              <li><a href="research.html#topics">Topics</a></li>
+              <li><a href="experts.html">Experts</a></li>
+              <li><a href="publications.html">Publications</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Events</h4>
+            <ul>
+              <li><a href="events.html#upcoming">Upcoming</a></li>
+              <li><a href="events.html#past">Past</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="about.html#press">Press</a></li>
+              <li>
+                <a href="https://www.facebook.com/share/1D9e3adX3u/" target="_blank"
+                  >Facebook</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© <span id="year"></span> Academy of Analytics and Research. All rights reserved.</p>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

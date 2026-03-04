@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Experts | Academy of Analytics and Research</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <a href="index.html">
+            <span class="logo-short">AAR</span>
+            <span class="logo-full">Academy of Analytics and Research</span>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research &amp; Analysis</a></li>
+            <li><a href="experts.html" class="active">Experts</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="search-toggle" aria-label="Open search">
+            <span class="search-toggle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="11" cy="11" r="5.25"></circle>
+                <line x1="15" y1="15" x2="20" y2="20"></line>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="search-bar" id="searchBar">
+        <div class="container search-inner">
+          <input
+            type="text"
+            placeholder="Search experts by name, topic, or region"
+            aria-label="Search experts"
+          />
+          <button type="button" class="btn btn-secondary">Search</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> &nbsp; / &nbsp; Experts
+        </div>
+        <h1>Experts</h1>
+        <p>
+          AAR fellows and scholars bring deep regional, thematic, and methodological
+          expertise to questions at the intersection of power, data, and global
+          governance.
+        </p>
+      </div>
+    </section>
+
+    <main class="layout-main">
+      <div class="container">
+        <div class="filters">
+          <label>Filter by:</label>
+          <select>
+            <option>All Programs</option>
+            <option>Youth Power &amp; Governance</option>
+            <option>Democracy &amp; Rule of Law</option>
+            <option>Technology &amp; Geopolitics</option>
+            <option>Climate &amp; Security</option>
+            <option>Global Health</option>
+          </select>
+          <select>
+            <option>All Regions</option>
+            <option>Global</option>
+            <option>Indo-Pacific</option>
+            <option>Europe</option>
+            <option>Middle East &amp; North Africa</option>
+            <option>Sub‑Saharan Africa</option>
+          </select>
+        </div>
+
+        <div class="grid-3">
+          <article class="card expert-card">
+            <h2 class="expert-name">Dr. Amina Rahman</h2>
+            <p class="expert-title">
+              Senior Fellow, Youth Power &amp; Democratic Resilience Program
+            </p>
+            <p class="list-text">
+              Focuses on youth movements, protest dynamics, and the evolution of
+              democratic legitimacy in an era of digital mobilization.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">Youth Movements</span>
+              <span class="pill">Democratic Resilience</span>
+              <span class="pill">Global South</span>
+            </div>
+          </article>
+
+          <article class="card expert-card">
+            <h2 class="expert-name">Jonas Müller</h2>
+            <p class="expert-title">
+              Director, Technology &amp; Geopolitics Lab
+            </p>
+            <p class="list-text">
+              Works at the intersection of emerging technologies, data governance,
+              and strategic competition in the Indo‑Pacific and Europe.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">AI Governance</span>
+              <span class="pill">Data Security</span>
+              <span class="pill">Indo‑Pacific</span>
+            </div>
+          </article>
+
+          <article class="card expert-card">
+            <h2 class="expert-name">Prof. Laila Haddad</h2>
+            <p class="expert-title">
+              Senior Fellow, Democracy &amp; Rule of Law Initiative
+            </p>
+            <p class="list-text">
+              Specializes in institutional sovereignty, constitutional design, and
+              the quiet work of democratic guardrails.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">Institutions</span>
+              <span class="pill">Rule of Law</span>
+              <span class="pill">Middle East &amp; North Africa</span>
+            </div>
+          </article>
+
+          <article class="card expert-card">
+            <h2 class="expert-name">Diego Alvarez</h2>
+            <p class="expert-title">
+              Fellow, Climate Security &amp; Urban Futures
+            </p>
+            <p class="list-text">
+              Examines how climate stress reshapes migration, urban governance, and
+              social contracts in rapidly growing cities.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">Climate Security</span>
+              <span class="pill">Urbanization</span>
+              <span class="pill">Latin America</span>
+            </div>
+          </article>
+
+          <article class="card expert-card">
+            <h2 class="expert-name">Dr. Meera Iyer</h2>
+            <p class="expert-title">
+              Senior Researcher, Global Health Governance
+            </p>
+            <p class="list-text">
+              Focuses on pandemic preparedness, multilateral health financing, and
+              public trust in global institutions.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">Global Health</span>
+              <span class="pill">Multilateralism</span>
+            </div>
+          </article>
+
+          <article class="card expert-card">
+            <h2 class="expert-name">Omar Khan</h2>
+            <p class="expert-title">
+              Research Fellow, Digital Society &amp; Information Integrity
+            </p>
+            <p class="list-text">
+              Studies disinformation, platform governance, and new models for
+              safeguarding public spheres online.
+            </p>
+            <div class="expert-tags">
+              <span class="pill">Digital Society</span>
+              <span class="pill">Information Integrity</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <div class="logo">
+            <a href="index.html">
+              <span class="logo-short">AAR</span>
+            </a>
+          </div>
+          <p>
+            The Academy of Analytics and Research (AAR) is a nonpartisan policy
+            institute dedicated to advancing data‑driven, globally informed
+            analysis for a more secure, just, and resilient world.
+          </p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html#mission">Our Mission</a></li>
+              <li><a href="about.html#leadership">Leadership</a></li>
+              <li><a href="about.html#careers">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Research</h4>
+            <ul>
+              <li><a href="research.html#topics">Topics</a></li>
+              <li><a href="experts.html">Experts</a></li>
+              <li><a href="publications.html">Publications</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Events</h4>
+            <ul>
+              <li><a href="events.html#upcoming">Upcoming</a></li>
+              <li><a href="events.html#past">Past</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="about.html#press">Press</a></li>
+              <li>
+                <a href="https://www.facebook.com/share/1D9e3adX3u/" target="_blank"
+                  >Facebook</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© <span id="year"></span> Academy of Analytics and Research. All rights reserved.</p>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
